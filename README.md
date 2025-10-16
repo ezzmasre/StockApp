@@ -230,11 +230,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👨‍💻 Author
 
-Your Name - [@yourhandle](https://twitter.com/yourhandle)
 
-Project Link: [https://github.com/yourusername/stock-portfolio-api](https://github.com/yourusername/stock-portfolio-api)
+
+
+Project Link: [https://github.com/ezzmasre/stock-portfolio-api](https://github.com/ezzmasre/Stockapp)
 
 ## 🙏 Acknowledgments
 
